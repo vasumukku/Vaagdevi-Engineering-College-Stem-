@@ -1,0 +1,31 @@
+## Tables
+
+A table is used to organize and display data in rows and columns.
+
+# Uses
+Student Records
+Employee Details
+Attendance Reports
+Examination Results
+
+# Advantages
+
+Easy to read
+Organized data
+Better comparison of information
+
+What is an HTML Form?
+
+An HTML Form is a section of a webpage used to collect information from users. 
+It contains different input fields such as text boxes, email fields, password fields, 
+radio buttons, checkboxes and submit buttons.
+
+Real-world example:
+
+When a student applies for college admission, the form collects:
+- Student Name
+- Email Address
+- Mobile Number
+- Gender
+- Course
+- Address
