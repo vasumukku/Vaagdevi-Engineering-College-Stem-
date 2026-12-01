@@ -1,0 +1,72 @@
+
+Introduction to HTML
+
+HTML (Hyper Text Markup Language) is the standard language used to create web pages. It provides the structure of a website and helps display content such as text, images, videos, tables, links, and forms in a web browser.
+
+## Features of HTML
+
+Easy to learn and use
+Platform independent
+Supported by all browsers
+Used to create web pages
+Works with CSS and JavaScript
+
+# Importance of HTML
+
+HTML acts as the foundation of every website. Without HTML, a web page cannot display content in a structured format.
+
+# Text Formatting Tags
+
+Text formatting tags are used to display and present text in different styles. They help improve readability and highlight important information on a webpage.
+
+# Uses of Text Formatting
+
+Display headings
+Create paragraphs
+Highlight important content
+Improve readability
+Organize information effectively
+
+# Benefits
+
+Better presentation
+Easy understanding
+Professional appearance
+Improved user experience
+
+# Hyperlinks
+
+A hyperlink is used to connect one webpage to another webpage, website, file, or resource. Hyperlinks help users navigate between different pages quickly and efficiently.
+
+# Uses of Hyperlinks
+Page navigation
+External website access
+Downloading files
+Connecting web resources
+
+# Benefits
+Easy navigation
+Better accessibility
+Improved user experience
+Faster information access
+
+# Lists
+
+Lists are used to display multiple pieces of information in an organized and structured format.
+
+# Types of Lists
+
+#Ordered List
+
+An ordered list displays items in a numbered sequence.
+
+# Unordered List
+
+An unordered list displays items using bullet points.
+
+# Importance of Lists
+
+Organizes content
+Improves readability
+Easy to understand
+Professional presentation
