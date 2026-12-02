@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Spinner</title>
+
+    <style>
+
+        .spinner {
+            width: 80px;
+            height: 80px;
+
+            border: 8px solid lightgray;
+            border-top: 8px solid blue;
+
+            border-radius: 50%;
+
+            animation: spin 1s infinite linear;
+        }
+
+        @keyframes spin {
+
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Loading Spinner</h2>
+
+    <div class="spinner"></div>
+
+</body>
+</html>

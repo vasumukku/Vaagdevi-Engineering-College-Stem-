@@ -8,3 +8,119 @@ Easy to align items
 Creates responsive layouts
 Adds spacing between items
 Arranges items neatly
+
+
+
+ Animations basic : 
+
+## First concept: Transform
+The transform property changes the appearance of an element.
+
+It has four important functions.
+
+A. translate() – Move an element
+
+.selector {
+    transform: translate(x axis, y axis); 
+}
+
+Explanation:
+- x = Move horizontally.
+- y = Move vertically.
+
+
+B. rotate() – Rotate an element
+.selector {
+    transform: rotate(45deg);
+}
+
+
+Explanation: Rotates the element by 45 degrees.
+
+C. scale() – Increase or decrease size
+.box {
+    transform: scale(1.5);
+}
+
+below 1 - going back
+above 1 -Increase size
+
+Explanation: Increases the element size to 1.5 times.
+
+D. skew() – Tilt an element
+.box {
+    transform: skew(20deg);
+}
+
+
+Explanation: Tilts the element.
+
+
+
+------------------------------------------
+
+## Transition
+
+Imagine you have a blue button. When you move your mouse over it, it changes to red.
+
+Without transition, the change happens immediately.
+
+With transition, the change happens smoothly.
+
+
+----------------------------------------------------
+
+animation: name duration repeat-count timing-function;
+
+
+--------------------------------------------------
+1. What is @keyframes?
+@keyframes defines the different stages of an animation.
+
+Think of it like a movie:
+- Starting position
+- Middle position
+- Ending position
+CSS follows these stages to create movement.
+
+
+@keyframes animationName {
+
+    from {
+        /* Starting CSS properties */
+    }
+    
+
+    to {
+        /* Ending CSS properties */
+    }
+
+}
+
+
+
+----------------
+
+@keyframes changeColor {
+
+    0% {
+        background-color: red;
+    }
+
+    25% {
+        background-color: yellow;
+    }
+
+    50% {
+        background-color: green;
+    }
+
+    75% {
+        background-color: orange;
+    }
+
+    100% {
+        background-color: blue;
+    }
+
+}
