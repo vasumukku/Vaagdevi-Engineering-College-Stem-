@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Flex demo</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;  /* row, column, row-reverse, column-reverse */
+            justify-content: end;    /* top to bottom */
+            align-items: end;         /* left to right */
+            height: 100vh;
+           
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(225, 103, 38);
+            margin: 10px;
+            text-align: center;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1>Flex demo</h1>
+    <div class="container">
+        <div class="box">box -1</div>
+        <div class="box">box -2</div>
+        <div class="box">box -3</div>
+    </div>
+    
+</body>
+</html>

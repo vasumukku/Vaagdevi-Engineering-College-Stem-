@@ -1,0 +1,10 @@
+## Flexbox:
+
+
+
+## Why Use Flexbox?
+
+Easy to align items
+Creates responsive layouts
+Adds spacing between items
+Arranges items neatly
