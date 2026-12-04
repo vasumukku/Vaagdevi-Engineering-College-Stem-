@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Mini Car Game</title>
+    <style>
+        .car{
+            width: 200px;
+            height: 200px;
+            animation: movecar 2s linear infinite alternate;
+        }
+        .car1{
+            width: 200px;
+            height: 200px;
+            animation: movecar1 2s linear infinite alternate;
+
+        }
+        @keyframes movecar{
+            from{
+                transform: translateX(0px) scale(1.0) ;
+            }
+            to{
+                transform: translateX(900px) scale(0.4) ;
+            }
+        }
+
+        @keyframes movecar1{
+            from{
+                transform: translateX(0px) scale(1.0) ;
+            }
+            to{
+                transform: translateX(-900px) scale(1.4) ;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Mini Car Game</h1>
+    <img src="https://static.vecteezy.com/system/resources/previews/019/069/155/original/sport-car-isolated-on-transparent-background-3d-rendering-illustration-free-png.png" alt="car" class="car" id="car">
+
+    <div style="text-align:end;">
+        <img src="https://static.vecteezy.com/system/resources/previews/023/374/284/non_2x/beautiful-car-transparent-background-free-png.png" alt="car" class="car1" id="car" >
+
+    </div>
+
+</body>
+</html>

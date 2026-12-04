@@ -1,0 +1,26 @@
+What is DOM?
+
+DOM = Document Object Model
+
+Simple Definition
+
+DOM is a bridge between HTML and JavaScript.
+
+It allows JavaScript to:
+
+Read HTML content
+Change HTML content
+Change CSS styles
+Add new elements
+Remove elements
+Respond to user actions
+Real-Life Example
+
+Imagine a webpage is a house.
+
+HTML = Building structure
+CSS = Painting and decoration
+JavaScript = Electrician who controls everything
+DOM = Wiring system that connects JavaScript to the house
+
+Without DOM, JavaScript cannot touch HTML elements.

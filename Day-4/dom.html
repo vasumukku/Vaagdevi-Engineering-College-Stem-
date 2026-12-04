@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <style>
+        .main-heading-style{
+            background-color: aqua;
+        }
+       </style>
+</head>
+<body>
+    <h1 id="main-heading">Hello....</h1>
+    <button class="changeheading" onclick="changename()">change heading</button>
+    <script>
+        function changename(){
+
+        
+        document.getElementById("main-heading").textContent ="hey................"
+        document.getElementById("main-heading").style.color="red"
+        document.getElementById("main-heading").classList.add("main-heading-style")
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Js mini project ...</title>
+</head>
+<body>
+    <h1>Random number game :</h1>
+    <input type="number"  placeholder="enter your fav number" id="userinput" />
+    <button onclick="check()">check</button>
+    <p id="status">Status: </p>
+
+    <script>
+        let x = Math.random() *20;
+        let RandomNUmber = Math.ceil(x); 
+        console.log(RandomNUmber); 
+
+        
+        
+        function check(){
+            
+            let inputValue = document.getElementById("userinput").value;
+            if(inputValue === ""){
+                alert("please enter any value");   
+            }else if(parseInt(inputValue)==RandomNUmber){
+                document.getElementById("status").textContent="you are win"
+            }else{
+                document.getElementById("status").textContent="you are loss"
+
+            }
+            
+            
+        }
+    </script>
+
+</body>
+</html>
