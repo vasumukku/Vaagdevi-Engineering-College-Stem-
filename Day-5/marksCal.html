@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Marks cal ..</title>
+</head>
+<body>
+    <h1>Marks calculator</h1>
+
+   <label for="c">C lang :</label>
+   <input id="c" type="text" placeholder="enter c lang  marks"/>
+
+<br>
+<br>
+
+   <label for="python">python lang :</label>
+   <input id="python" type="text" placeholder="enter python lang  marks"/>
+<br>
+<br>
+
+<button onclick="validation()">Check </button>
+
+<h3>status: <span id="status">........</span> </h3>
+
+
+<script>
+
+  
+
+    function validation(){
+
+    let marks1 = Number(document.getElementById("c").value);
+    let marks2 = Number(document.getElementById("python").value);
+
+    let sum=marks1+marks2;
+
+
+        if (marks1 == "" || marks2=="" ){
+            alert("please enter al fields....")
+        }else{
+            if (sum>=100){
+                // document.getElementById("status").textContent="pass."
+                if(sum>190){
+                     document.getElementById("status").textContent="A+ grade."
+                     document.getElementById("status").style.color="Green"
+                }else if(sum>170){
+                     document.getElementById("status").textContent="A grade"
+                }else if(sum>150){
+                     document.getElementById("status").textContent="B + grade"
+                }else{
+                     document.getElementById("status").textContent="c grade."
+                }
+            }else{
+                document.getElementById("status").textContent="fail."
+            }
+        }
+    }
+</script>
+
+</body>
+</html>
