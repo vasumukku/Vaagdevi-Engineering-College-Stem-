@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Lucky draw...</title>
+</head>
+<body>
+    <h1>Luck draw choclate box ...</h1>
+    <input type="text" name="" id="username">
+    <button onclick="adduser()">Add name </button>
+
+    <button onclick="check()">Shuffle</button>
+
+    <h5>winner:  <span id="luckyperson"> .............</span></h5>
+
+    <script>
+
+        let box =[] ;
+
+        function adduser(){
+
+            if (document.getElementById("username").value==""){
+                alert("please enter a name ..")
+            }else{
+
+                box.push(document.getElementById("username").value);
+                document.getElementById("username").value="";
+            }
+
+        }
+
+
+        function check(){
+            let lengthofbox=box.length;
+            if(box.length>=1){
+                let randomNumber = Math.ceil(Math.random()*lengthofbox);
+                document.getElementById("luckyperson").textContent=box[randomNumber];
+            }
+        }
+
+
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            text-align: center;
+        }
+
+        #bulb{
+            height: 200px;
+            width: 200px;
+            border-radius: 20px;
+        }
+
+        #cat{
+            height: 200px;
+            width: 200px;
+            border-radius: 20px;
+        }
+    </style>
+    <title>Cat project </title>
+</head>
+<body>
+    
+    <img src="https://images.pexels.com/photos/1556704/pexels-photo-1556704.jpeg?cs=srgb&dl=pexels-daniel-reche-718241-1556704.jpg&fm=jpg" alt="bulb" id="bulb">
+    <br>
+    <img src="https://tse3.mm.bing.net/th/id/OIP.8KAKVj822YyaDvwbBX3LSgHaHo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="cat" id="cat">
+
+    <br>
+    <button onclick="on()">Light on</button>
+    <button onclick="of()">light of</button>
+
+
+
+    <script>
+
+        function on(){
+            document.getElementById("bulb").src="https://images.pexels.com/photos/1556704/pexels-photo-1556704.jpeg?cs=srgb&dl=pexels-daniel-reche-718241-1556704.jpg&fm=jpg";
+            document.getElementById("cat").src="https://tse3.mm.bing.net/th/id/OIP.8KAKVj822YyaDvwbBX3LSgHaHo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3";
+
+        }
+
+
+        function of(){
+            document.getElementById("bulb").src="https://media.istockphoto.com/id/523616495/photo/light-bulb.jpg?s=612x612&w=0&k=20&c=pjv-wWMBRNvnE5G68k5CWe6id34gkvxkMleizCj1AYM=";
+            document.getElementById("cat").src="https://cdn.wallpapersafari.com/60/60/FzAev6.jpg";
+            
+        }
+    </script>
+
+</body>
+</html>  
