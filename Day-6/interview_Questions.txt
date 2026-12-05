@@ -1,0 +1,14 @@
+1.callback
+2.timeintervals
+3.prommises-then,catch,async,await
+4.exception -try,catch
+5.event loop
+6.event bubling
+7.even deligation
+8.debouncing and throttling
+9.hosting
+10.temporal dead zone
+11.fetch handing 
+12.high order function --map,filter,reduce
+13.event--inline,addeventlistenrs
+14.layout methods

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f7fb;
+            color: #1f2937;
+        }
+        h1 {
+            margin: 0;
+            padding: 24px 20px;
+            text-align: center;
+            color: white;
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+        }
+        #main-parent {
+            width: min(1200px, 92%);
+            margin: 32px auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+        }
+        .product-card {
+            width: 260px;
+            min-height: 420px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(31, 41, 55, 0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 24px rgba(31, 41, 55, 0.14);
+        }
+        .product-card img {
+            width: 150px;
+            height: 150px;
+            margin: 10px 0 16px;
+            object-fit: contain;
+        }
+        .category {
+            margin: 0 0 8px;
+            padding: 5px 10px;
+            color: #1d4ed8;
+            background: #eff6ff;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .title {
+            margin: 8px 0;
+            min-height: 44px;
+            font-size: 16px;
+            line-height: 1.35;
+            text-align: center;
+        }
+        .description {
+            margin: 0 0 12px;
+            color: #6b7280;
+            font-size: 13px;
+            line-height: 1.5;
+            text-align: center;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .price {
+            margin: auto 0 8px;
+            color: #16a34a;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .id {
+            margin: 0;
+            color: #9ca3af;
+            font-size: 12px;
+        }
+        @media (max-width: 600px) {
+            #main-parent { width: 94%; gap: 16px; }
+            .product-card { width: 100%; }
+        }
+    </style>
+
+    <h1>Flipcart</h1>
+    <div id="main-parent"></div>
+
+    <script>
+        const parent = document.getElementById("main-parent");
+
+        fetch('https://fakestoreapi.com/products')
+            .then(response => response.json())
+            .then(data => {
+                data.forEach(curr => {
+                    const card = document.createElement("div");
+                    card.className = "product-card";
+
+                    const id = document.createElement("p");
+                    id.className = "id";
+                    id.textContent = "Product ID: " + curr.id;
+
+                    const title = document.createElement("h2");
+                    title.className = "title";
+                    title.textContent = curr.title;
+
+                    const price = document.createElement("p");
+                    price.className = "price";
+                    price.textContent = "₹" + curr.price;
+
+                    const description = document.createElement("p");
+                    description.className = "description";
+                    description.textContent = curr.description;
+
+                    const category = document.createElement("p");
+                    category.className = "category";
+                    category.textContent = curr.category;
+
+                    const image = document.createElement("img");
+                    image.src = curr.image;
+                    image.alt = curr.title;
+
+                    card.append(image, category, title, description, price, id);
+                    parent.appendChild(card);
+                });
+            })
+            .catch(error => console.log(error));
+    </script>
+
+</body>
+</html>
