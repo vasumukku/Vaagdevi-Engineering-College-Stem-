@@ -1,0 +1,19 @@
+1. What is Scanner Class?
+
+The Scanner class in Java is used to accept input from the user at runtime.
+
+It belongs to the java.util package.
+
+In simple words, Scanner allows us to take information from the keyboard and use it inside our Java program.
+
+Real-time example:
+
+Imagine we are developing a student registration application.
+
+We need to collect:
+- Student name
+- Age
+- Roll number
+- Course name
+- Marks
+Instead of hardcoding these values, we can ask the user to enter them using the Scanner class.

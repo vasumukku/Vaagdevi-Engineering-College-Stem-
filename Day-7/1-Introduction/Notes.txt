@@ -1,0 +1,27 @@
+1. What is Java?
+
+Java is a high-level, object-oriented, class-based programming language used to develop applications that can run on different operating systems.
+
+Java was developed by James Gosling and his team at Sun Microsystems and officially released in 1995.
+
+Today, Java is maintained by Oracle and the OpenJDK community.
+
+
+Simple example:
+
+Imagine we are developing a banking application.
+
+Using Java, we can develop:
+- Customer registration.
+- Money transfers.
+- Account balance checking.
+- Transaction history.
+- Secure payment processing.
+Java helps us build applications with reusable code, security, and good performance.
+
+
+
+Features :
+
+Java provides features such as platform independence, object-oriented programming, security, robustness, multithreading, portability, and automatic memory management. These features help developers build reliable, reusable, and scalable applications.
+
