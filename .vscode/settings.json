@@ -1,3 +1,10 @@
 {
-    "java.debug.settings.onBuildFailureProceed": true
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.project.sourcePaths": [
+        "Day-9\\JDBC\\lib",
+        "Day-9\\JDBC\\src"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\EdunetFoundation\\Downloads\\mysql-connector-j-26.10.0\\mysql-connector-j-26.10.0\\mysql-connector-j-26.10.0.jar"
+    ]
 }
