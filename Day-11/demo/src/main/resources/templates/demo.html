@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" th:href="@{style.css}">
+</head>
+<body>
+
+       <div th:replace="~{header :: header1}"></div>
+
+    <img th:src="@{https://www.infoescola.com/wp-content/uploads/2010/08/husky-siberiano_71212480.jpg}" alt="">
+
+    <div class="parent-1" th:each="student : ${student1}">
+            <h1 th:text="${student.id}"></h1>
+            <h1 th:text="${student.name}"></h1>
+            <h1 th:text="${student.location}"></h1>
+
+    </div> 
+
+
+     <div th:object="${student1}">
+            <h1 th:text="*{id}"></h1>
+            <h1 th:text="*{name}"></h1>
+            <h1 th:text="*{location}"></h1>
+
+    </div> 
+</body>
+</html>

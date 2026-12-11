@@ -1,0 +1,17 @@
+Thymleaf project creation
+
+create a new folder inside desktop -folder-name(thymleaf-demo) 
+open a folder inside vs code 
+crtl + shift + p
+create a maven project 
+specify spring boot version -4.2.0
+specify project language - java 
+input group id -->com.example 
+input artifact id --->project name (demo or something) 
+input package name --->com.example 
+specify packaging type : jar 
+specify java version : 17
+choose dependencies  ->spring web ,dev tool ,thymleaf
+choose folder for project 
+open project 
+

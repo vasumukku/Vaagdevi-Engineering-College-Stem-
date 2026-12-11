@@ -1,0 +1,11 @@
+body{
+    background-color: red;
+    height: 100vh; 
+}
+.parent-1{
+    color: rgb(255, 254, 251);
+}
+img{
+    height: 500px;
+    width: 500px;
+}
