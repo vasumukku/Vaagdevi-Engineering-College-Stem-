@@ -1,0 +1,26 @@
+project working flow 
+1.localhost/mens
+2.controller -->@getmapping(/men)
+3.service ---->
+4.reposity
+5.entity
+6.db
+----------------------------
+project creation flow 
+
+1.enity->
+2.reposity
+3.application properties 
+4.service 
+5.controller 
+6.user req 
+
+--------------------------
+
+dependencies 
+
+1.spring web
+2.spring dev
+3.thymleaf
+4.spring MySQL
+5.spring jpa 
